@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:background="#1E1E2F"
+    tools:context=".MainActivity">
+
+    <!-- Vista del personaje -->
+    <FrameLayout
+        android:layout_width="0dp"
+        android:layout_weight="3"
+        android:layout_height="match_parent"
+        android:gravity="center">
+
+        <ImageView
+            android:id="@+id/basePersonaje"
+            android:layout_width="220dp"
+            android:layout_height="340dp"
+            android:layout_gravity="center"
+            android:contentDescription="Personaje base"
+            android:src="@drawable/pieles_1" />
+
+        <!-- Sombrero (arriba) -->
+        <ImageView
+            android:id="@+id/personajeSombrero"
+            android:layout_width="120dp"
+            android:layout_height="80dp"
+            android:layout_gravity="top|center_horizontal"
+            android:layout_marginTop="10dp"
+            android:contentDescription="Sombrero" />
+
+        <!-- Camisa (medio) -->
+        <ImageView
+            android:id="@+id/personajeCamisa"
+            android:layout_width="140dp"
+            android:layout_height="100dp"
+            android:layout_gravity="center"
+            android:contentDescription="Camisa" />
+
+        <!-- Pantalón (medio-abajo) -->
+        <ImageView
+            android:id="@+id/personajePantalon"
+            android:layout_width="140dp"
+            android:layout_height="100dp"
+            android:layout_gravity="bottom|center_horizontal"
+            android:layout_marginBottom="80dp"
+            android:contentDescription="Pantalón" />
+
+        <!-- Zapatos (abajo) -->
+        <ImageView
+            android:id="@+id/personajeZapatos"
+            android:layout_width="140dp"
+            android:layout_height="60dp"
+            android:layout_gravity="bottom|center_horizontal"
+            android:layout_marginBottom="10dp"
+            android:contentDescription="Zapatos" />
+
+    </FrameLayout>
+
+    <!-- Panel lateral -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_weight="2"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="10dp">
+
+        <Spinner
+            android:background="@color/white"
+            android:id="@+id/spinnerCategorias"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"/>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerRopa"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"/>
+    </LinearLayout>
+
+</LinearLayout>

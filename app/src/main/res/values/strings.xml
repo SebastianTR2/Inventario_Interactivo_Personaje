@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Inventario_Interactivo_Personaje</string>
+
+    <string name="wardrobe">Armario</string>
+    <string name="armor">Armadura</string>
+    <string name="weapons">Armas</string>
+    <string name="accessories">Accesorios</string>
+    <string name="outfit_sets">Conjuntos</string>
+    <string name="cosmetics">Cosméticos</string>
+    <string name="wardrobe_button">Armario</string>
+    <string name="all">Todos</string>
+    <string name="helmets">Cascos</string>
+    <string name="chestplates">Pechera</string>
+    <string name="leggings">Pantalones</string>
+    <string name="boots">Botas</string>
+    <string name="mystic_robe">Túnica Mística</string>
+    <string name="dragon_crown">Corona del Dragón</string>
+    <string name="download">Descargar</string>
+    <string name="personaje_desc">Personaje</string>
+
+</resources>
